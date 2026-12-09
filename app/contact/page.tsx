@@ -105,7 +105,7 @@ export default function Contact() {
           <div className="flex items-center justify-center text-center">
             <div className={`space-y-6 transform transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'}`}>
               <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
-                DON'T HESITATE TO<br />
+                DON&apos;T HESITATE TO<br />
                 <span className="text-yellow-400">CONTACT US</span><br />
                 FOR MORE INFORMATION!
               </h1>
@@ -207,7 +207,7 @@ export default function Contact() {
             <div className="bg-white text-gray-900 p-6">
               <p className="text-center text-sm">
                 The location map will be loaded from an external source, Google Maps. 
-                By loading Google Maps, you authorize the configuration of analytics cookies and the storage of your IP address on Google's servers.
+                By loading Google Maps, you authorize the configuration of analytics cookies and the storage of your IP address on Google&apos;s servers.
               </p>
             </div>
           </div>

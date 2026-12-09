@@ -208,9 +208,9 @@ export default function About() {
               </h2>
               <div className="w-24 h-1 bg-yellow-400 rounded-full"></div>
               <p className="text-gray-300 text-lg leading-relaxed">
-                "Passionate" about cars, we had the vision to "Reinvent" for you in Switzerland, the
-                "Intelligent" choice to discover "Innovation", "Comfort", "Elegance" and Luxury in
-                the automotive world, to enjoy it like a "PRINCE", at the best price.
+                &quot;Passionate&quot; about cars, we had the vision to &quot;Reinvent&quot; for you in Switzerland, the
+                &quot;Intelligent&quot; choice to discover &quot;Innovation&quot;, &quot;Comfort&quot;, &quot;Elegance&quot; and Luxury in
+                the automotive world, to enjoy it like a &quot;PRINCE&quot;, at the best price.
               </p>
               <p className="text-gray-300 text-lg leading-relaxed">
                 Our goal is to offer you a unique car rental service for all your travel needs within
@@ -289,7 +289,7 @@ export default function About() {
                 </p>
               </div>
               <p className="text-gray-300 text-lg leading-relaxed">
-                <strong>You are in the ideal place and you have made the "Intelligent" choice, PRINCE LIMOUSINE.</strong>
+                <strong>You are in the ideal place and you have made the &quot;Intelligent&quot; choice, PRINCE LIMOUSINE.</strong>
               </p>
               <p className="text-gray-300 text-lg leading-relaxed">
                 <strong>Our teams of professionals remain at your disposal daily, for all your transportation needs.</strong>
@@ -312,7 +312,7 @@ export default function About() {
               <span className="text-yellow-400">E</span>legance -{' '}
               <span className="text-yellow-400">L</span>uxury<br />
               <span className="mt-4 block">
-                That's <span className="text-yellow-400">PRINCE</span> LIMOUSINE
+                That&apos;s <span className="text-yellow-400">PRINCE</span> LIMOUSINE
               </span>
             </h2>
             <div className="w-24 h-1 bg-yellow-400 mx-auto rounded-full"></div>
@@ -357,7 +357,7 @@ export default function About() {
             <span className="text-yellow-400">E</span>legance &{' '}
             <span className="text-yellow-400">L</span>uxury<br />
             <span className="mt-4 block">
-              That's <span className="text-yellow-400">PRINCE</span> LIMOUSINE
+              That&apos;s <span className="text-yellow-400">PRINCE</span> LIMOUSINE
             </span>
           </h2>
 
