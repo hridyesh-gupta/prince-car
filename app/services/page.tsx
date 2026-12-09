@@ -342,7 +342,7 @@ export default function Services() {
               <span className="text-yellow-400">P</span>erformance - <span className="text-yellow-400">R</span>evolution<br />
               <span className="text-yellow-400">I</span>nnovation - <span className="text-yellow-400">N</span>ovelty<br />
               <span className="text-yellow-400">C</span>omfort - <span className="text-yellow-400">E</span>legance & <span className="text-yellow-400">L</span>uxury<br />
-              <span className="mt-4 block">That's <span className="text-yellow-400">PRINCE</span> LIMOUSINE</span>
+              <span className="mt-4 block">That&apos;s <span className="text-yellow-400">PRINCE</span> LIMOUSINE</span>
             </h2>
             
             <div className="w-24 h-1 bg-yellow-400 mx-auto rounded-full mb-8"></div>

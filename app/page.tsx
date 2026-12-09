@@ -117,7 +117,7 @@ export default function Home() {
               </h1>
               <p className="text-lg text-gray-300 max-w-3xl mx-auto">
                 <strong>Visit Switzerland or Europe behind the wheel of a convertible, city car, 4X4 or get driven in a van by a professional chauffeur.<br />
-                The ideal solution and the "Intelligent" choice is Prince Limousine.</strong>
+                The ideal solution and the &quot;Intelligent&quot; choice is Prince Limousine.</strong>
               </p>
               <div className="flex justify-center space-x-4">
                 <Link href="/about">
